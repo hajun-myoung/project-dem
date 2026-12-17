@@ -30,3 +30,9 @@ npm run preview
 - ‘내 과제’는 최근 10건의 생성 설정만 메모리에 보관합니다. 새로고침하면 비워집니다. 모바일에서는 ‘시작’ 메뉴에서 내 과제와 사용법을 열 수 있습니다.
 
 [Galmuri](https://galmuri.quiple.dev) 글꼴은 SIL Open Font License 1.1에 따라 사용합니다. 라이선스는 [여기](./public/Galmuri-LICENSE.txt)에 있습니다.
+
+## GitHub Pages 자동 배포
+
+`main`에 푸시하면 [Pages 워크플로](../.github/workflows/pages.yml)가 Node.js 24에서 테스트와 빌드를 실행하고, 기존 Google 사이트 인증 파일을 포함한 `web/dist/`를 [공개 사이트](https://hajun-myoung.github.io/project-dem/)에 배포합니다.
+
+저장소의 **Settings → Pages → Build and deployment → Source**는 **GitHub Actions**로 설정합니다. 수동으로 재배포하려면 **Actions → Deploy D.E.M. to GitHub Pages → Run workflow**에서 `main`을 선택합니다.
